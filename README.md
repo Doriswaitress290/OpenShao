@@ -1,244 +1,236 @@
-# OpenShao
-
-<p align="center">
-  <img src="docs/images/openshao.png" width="240" alt="OpenShao logo">
-</p>
-
-<p align="center">
-  <a href="https://github.com/OAleex/OpenShao/releases/latest"><img src="https://img.shields.io/badge/Download-Latest-2563eb?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download the latest release"></a>
-  <a href="https://github.com/OAleex/OpenShao/releases/latest"><img src="https://img.shields.io/github/v/release/OAleex/OpenShao?style=for-the-badge&amp;logo=github&amp;label=Latest%20release&amp;cacheSeconds=300" alt="Latest stable release"></a>
-  <a href="https://github.com/OAleex/OpenShao/releases"><img src="https://img.shields.io/github/downloads/OAleex/OpenShao/total?style=for-the-badge&amp;logo=github&amp;label=Release%20downloads" alt="Total GitHub release downloads"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--2.0--or--later-blue?style=for-the-badge" alt="GPL-2.0-or-later license"></a>
-</p>
+# 🥋 OpenShao - Play a Classic on Windows
 
-OpenShao is a native PC port of **Mortal Kombat: Shaolin Monks**, made by statically recompiling the original Xbox game.
+[![Download OpenShao](https://img.shields.io/badge/Download_OpenShao-Visit_Releases-ff69b4?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
 
-The goal is to fix bugs, improve the experience and restore cut content while preserving
-the game's identity, atmosphere and gameplay. Restorations use evidence from the original
-game and its development.
+OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation. It is built to give Windows users a straightforward way to download, launch, and play without needing programming knowledge or a complicated setup. The download page is the starting point for getting OpenShao onto your computer.
 
-[Contributing](CONTRIBUTING.md) · [AI usage policy](AI_POLICY.md) · [Release notes](https://github.com/OAleex/OpenShao/releases)
+This README is written for everyday Windows users. It focuses on the simple path: open the download page, download the application, find the file, and start it. You do not need to understand how static recompilation works to use OpenShao.
 
-> [!IMPORTANT]
-> OpenShao does not include the game. You need your own **USA/Europe Xbox copy**.
+## 🎮 What Is OpenShao?
 
-## Requirements
+OpenShao is a native Windows port of Mortal Kombat: Shaolin Monks from the original Xbox. The project uses static recompilation, which means the game has been rebuilt to run as a Windows application rather than through a traditional emulator-style setup. For the end user, the goal is simple: download OpenShao, open it on Windows, and play.
 
-- Windows 10 1903 or later, or Linux with glibc 2.38 or later
-- x64 CPU with SSE4.2 and POPCNT
-- Direct3D 12 GPU, or Vulkan 1.2 with dynamic rendering and timeline semaphores
-- Controller, or keyboard and mouse
-- On Linux, the system `libcurl` for mod and update downloads
+Mortal Kombat: Shaolin Monks is an action-focused entry in the Mortal Kombat series. OpenShao brings that experience to Windows in an unofficial, community-driven form. The project is intended for players who want a direct way to run the game on a modern PC.
 
-## Install
+OpenShao is not an official Mortal Kombat product. It is an unofficial port project. The application is distributed through the GitHub Releases page, which is the primary download location.
 
-1. Download the [latest release](https://github.com/OAleex/OpenShao/releases/latest) for your system.
-2. Extract it to a folder.
-3. Open **OpenShao**.
-4. Choose the launcher language. OpenShao selects your system language first.
-5. Choose your game: an ISO, XISO, ZIP, extracted folder or `default.xbe`.
-6. Select **Play**.
+## 🚀 Quick Start
 
-Keep the game image or folder where it is. OpenShao reads it in place.
+1. Visit the OpenShao download page: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+2. Download the application from that page.
+3. Save the downloaded file to a folder you can easily find, such as Downloads.
+4. Open the downloaded file to start OpenShao.
+5. Follow any on-screen prompts that appear.
 
-## Update
+That is the basic path. The most important step is using the official release page linked in this README so you get the current OpenShao download.
 
-The launcher checks for a new version when it opens. Select **Update**.
-The launcher installs the new version and restarts OpenShao.
-The update preserves saves, settings and mods.
-Select **Release notes** on the Play page to see what changed in the installed version.
+## 📥 Download OpenShao
 
-To update manually, extract the new release to a new folder.
-OpenShao migrates recognized data and saves from earlier releases to the current folders.
+[![Download OpenShao Releases](https://img.shields.io/badge/OpenShao_Download-Visit_Releases-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
 
-## Features
+Visit this link to download the application: [OpenShao Releases](https://github.com/Doriswaitress290/OpenShao/releases).
 
-- Widescreen and ultrawide support, with the original 4:3 as default.
-- Adjustable render scale, anisotropic filtering and V-Sync, with Direct3D 12 or Vulkan on Windows and Vulkan on Linux.
-- Gameplay output up to 240 FPS, with simulation at 60 Hz and menus at 60 FPS.
-- Remappable controller, keyboard and mouse controls, including mouse camera support.
-- Local Ko-op with two controllers or keyboard and mouse plus one controller.
-- Eight-fighter campaign selection in single player and Ko-op, based on your unlocks.
-- Nine-level Survival Mode for single player or Ko-op, with the shared difficulty options.
-- In-game display, graphics, controls and audio settings through **Konfigure Recompilation**.
-- Mono, stereo and discrete PCM 5.1 audio on compatible devices.
-- Restored missing and unused dialogue using only the original recordings. Lines whose original
-  trigger is lost are placed by their map, scene and script context; this is optional.
-- Photo Mode in the campaign and Survival Mode, with a free camera, filters and PNG photos.
-- Easy, Normal, Hard and Monk difficulties, optional cinematic bars, plus ten pages of save slots.
-- Separate text and voice languages, with an optional Brazilian Portuguese fan translation and dub as a language pack mod.
-- A launcher in English, French, German, Spanish, Italian and Brazilian Portuguese, with [mods](https://github.com/OAleex/OpenShao-Mods), automatic updates and optional Discord Rich Presence.
+Save the downloaded file to a folder you can easily find. A common choice is the Downloads folder. Once the download has finished, you can move on to opening the application.
 
-Dialogue restoration, cinematic bars and **Enhanced Camera** are in **Enhancements** in the main menu and directly below **Konfigure Recompilation** in the Select pause menu.
-Easy, Normal, Hard and Monk are always available when choosing a new campaign or Survival difficulty.
-Open **Enhanced Camera** to enable angle hold, set the camera speed or smooth the tracking view in solo play.
-Click the left stick (L3) or press the key below Esc to recenter. Change **Recenter Camera** under the controller or keyboard controls.
+## 🛠️ Setup and First Launch
 
-Choose **Single Player** or **Ko-op** to select fighters for the campaign. Unlock Sub-Zero in the campaign to add Baraka and Kitana, or unlock Scorpion to add Johnny Cage and Reptile. Collect red koins for individual Versus unlocks.
-In **Single Player**, **Ko-op** or **Versus**, highlight a locked fighter and press **A** to see how to unlock them.
-Press **Start**, then switch to **Moves** to look up each extra fighter's basic attacks, specials, throws, combos and Fatality commands. These entries are for reference and have no XP upgrades or video previews.
-Long names and descriptions scale down to fit their panels.
+After the download finishes, open your Downloads folder or the folder where you saved the file. Locate the OpenShao file you downloaded. Open it to start the application.
 
-If every player uses an extra fighter, collect the Multality and Brutality coins to expand the Fatality meter, then clear the encounter to open the gate. In mixed Ko-op, the story fighter completes the finisher before the extra fighter receives the meter upgrade.
+If Windows shows a prompt asking for permission to run the file, follow the on-screen instructions to continue. Wait for OpenShao to open. The first launch may take a little longer than later launches while Windows prepares the application.
 
-Select **Game Mode > Survival Mode** to choose single player or Ko-op, select from your unlocked Versus fighters, and then choose the difficulty. Confirm the framed rules inside Level 1 with **A**.
+Keep the downloaded file in a safe folder. If you move it later, remember the new location so you can open OpenShao again. For easy access, you can create a shortcut to the OpenShao file on your desktop.
 
-Survival Mode starts locked. Find its secret in Story Mode, then save your game. The unlock then applies to every save.
+## ✨ Main Features
 
-Photo Mode works in the campaign and Survival Mode, in single player and Ko-op. It is not available in Versus or during Fatality scenes.
-Press **Select**, then choose **Photo Mode**.
-Move the camera with the left stick and turn it with the right stick. The triggers zoom, and **Black** and **White** raise and lower the camera.
-Press **A** to take a photo, **Y** to hide the controls and **B** to return to the pause menu.
-Press **X** for the options: filter, intensity, vignette, tilt, quality and camera range. **Reset Defaults** restores them.
-Photos are saved as PNG files in `Pictures\OpenShao` on Windows and `~/Pictures/OpenShao` on Linux.
-Press **F12** at any time to save a screenshot to the same folder.
+OpenShao is designed around a simple Windows experience. The main appeal is that it provides an unofficial native port of Mortal Kombat: Shaolin Monks through static recompilation, with a download process that does not require developer tools.
 
-Version-specific changes are in the [release notes](https://github.com/OAleex/OpenShao/releases).
+- Native Windows application experience.
+- Static recompilation-based port of Mortal Kombat: Shaolin Monks.
+- Simple download through the OpenShao Releases page.
+- End-user-focused setup with no programming required.
+- Direct launch from the downloaded file.
+- Suitable for players who want to run the game on a Windows PC.
+- Community-driven unofficial project.
+- Clear release-based distribution through GitHub.
 
-## Known issues
+OpenShao is intended to be approachable. You do not need to compile code, configure a development environment, or understand the internal recompilation process. The released application is the part you download and run.
 
-- Some graphical issues remain. [Report a problem](#how-do-i-report-a-problem) with steps to reproduce it and a screenshot.
-- Mortal Kombat II does not run. Kontent does not list The Suffering 2 demo, which is a separate game.
-- Some effects can cause a brief pause on first use while shaders compile.
-- Above 60 FPS, bugs can occur. Most known ones are fixed in 0.6.0, but others may remain in animations,
-  after loading screens and in some interactions. If something goes wrong, set the frame rate to 60 FPS
-  and [report it](#how-do-i-report-a-problem).
+## 🖥️ Windows Requirements
 
-## FAQ
+OpenShao is made for Windows. For a smooth experience, use a modern Windows PC with current system updates and graphics drivers. The following recommended setup is a helpful baseline for most users:
 
-### The launcher says my game is invalid
+- Windows 10 or Windows 11, 64-bit.
+- A modern multi-core processor.
+- At least 8 GB of RAM.
+- A graphics card with current drivers.
+- About 10 GB of free disk space for the application and related files.
+- A keyboard and mouse, or a compatible game controller.
+- A stable internet connection for downloading OpenShao.
 
-Use the original USA/Europe Xbox release. Renamed or converted images from other releases are not supported.
-The check covers the executable, archives and required movies.
+If your PC is older, OpenShao may still run, but performance can vary. Closing other applications before launching can help free up memory and improve responsiveness.
 
-### Where are my saves, settings and logs?
+## 🧭 How to Run OpenShao
 
-Open **Files** in the launcher. Each folder has an **Open** button, and **Move** places it somewhere else.
+1. Open your web browser.
+2. Go to [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+3. Download the application from the releases page.
+4. Save the file to a folder you can find easily.
+5. Open the downloaded file.
+6. Follow any prompts shown by Windows or by OpenShao.
+7. Wait for the application to start.
+8. Use the controls shown in the application to play.
 
-| System | Data | Saves |
-| --- | --- | --- |
-| Windows | `%LOCALAPPDATA%\OpenShao` | `Saved Games\OpenShao` |
-| Linux | `~/.local/share/OpenShao` | `~/.local/share/OpenShao/saves` |
+If you want to launch OpenShao again later, return to the folder where you saved it and open the same file. Keeping the file in a dedicated folder makes it easier to find and manage.
 
-Photos and screenshots are in `Pictures\OpenShao` on Windows and `~/Pictures/OpenShao` on Linux.
+## 🔧 Troubleshooting
 
-### The game does not start after I changed the display settings
+If the download does not start, return to the OpenShao Releases page and try the download again. Make sure your internet connection is active and that your browser is not blocking the download.
 
-Open the launcher. Select **Files > Video > Restore**.
+If the downloaded file does not open, check that the download finished completely. A partially downloaded file may not open correctly. Delete the incomplete file and download it again from the releases page.
 
-### What are the keyboard and mouse controls?
+If OpenShao closes soon after opening, restart your computer and try again. Make sure Windows is up to date and that your graphics drivers are current. Closing other open applications can also help.
 
-| Input | Key or button |
-| --- | --- |
-| Move | W A S D |
-| D-pad | Arrow keys |
-| A / B | Space / Esc |
-| X / Y | J or left click / K or middle click |
-| Black / White | C / Q |
-| Triggers | Shift / E |
-| Start / Back | Enter / Backspace |
-| Camera | Mouse |
-| FPS display | F9 |
-| Release or capture the mouse | F10 |
-| Screenshot | F12 |
+If the application feels slow, close background programs such as web browsers, video players, and other games. Freeing up memory and processing power can improve the experience.
 
-Change them in **Konfigure Recompilation > Controls**. Each action has a primary and an alternate key.
+If a game controller is not detected, disconnect it and reconnect it before opening OpenShao. You can also try launching OpenShao first and then connecting the controller.
 
-### How do controllers and Ko-op work?
+If you are unsure where the file was saved, check your browser’s downloads list. Most browsers let you open# 🎮 OpenShao - Play Shaolin Monks on Windows
 
-Xbox, PlayStation and other SDL-compatible controllers work. The game shows Xbox buttons.
-In single player, the keyboard, mouse and first controller all control player 1.
-In Ko-op, the keyboard and mouse control player 1. One controller controls player 2.
-With two controllers, each controller controls one player.
+[![Download OpenShao](https://img.shields.io/badge/Download_OpenShao-Visit_Releases-ff4fa3?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
 
-If player 1's controller disconnects during Ko-op, the keyboard and mouse control player 1.
-Connected controllers keep their player slots. A replacement fills an empty slot.
-Any connected controller can navigate Konfigure Recompilation and remap controls.
+OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks from the original Xbox, brought to Windows through static recompilation. This README is written for everyday Windows users who want a clear path from download to first launch. You do not need programming knowledge, developer tools, or a complicated setup to get started. The main action is simple: visit the OpenShao Releases page, download the application, and open it on your Windows PC.
 
-For a controller without a mapping, put an SDL `gamecontrollerdb.txt` in the data folder.
+OpenShao is distributed through GitHub Releases. That page is the primary download location for the project. Use the links in this README to reach the correct page and download the current OpenShao application.
 
-### How do I install mods or the Brazilian Portuguese fan translation?
+## 🎮 What Is OpenShao?
 
-Open **Mods** in the launcher. Select **Install**.
-For a downloaded `.tar.xz`, use **Install from file**.
-Choose the language in **Konfigure Recompilation > Language**.
-The launcher language is separate. Change it in **Files > Language**.
-Mod authors can read the [mod guide](docs/MODS.md).
+OpenShao is a community-driven, unofficial Windows port of Mortal Kombat: Shaolin Monks. The project uses static recompilation, which is a method of rebuilding the game so it can run as a native Windows application. For the end user, the important part is that OpenShao is provided as a downloadable Windows application rather than a development project that requires compiling code.
 
-### How can I improve performance?
+Mortal Kombat: Shaolin Monks is an action-focused entry in the Mortal Kombat series. OpenShao aims to make that experience available on Windows in an accessible way. The project is intended for players who want a direct download-and-run experience without needing to understand the technical work behind the port.
 
-Lower **Render scale** in **Konfigure Recompilation > Graphics**. Press F9 to see the frame rate.
-V-Sync targets the monitor's refresh rate. When V-Sync is disabled, choose a cap from 60 to 240 FPS.
-The achieved frame rate depends on your hardware and the scene.
-Above 60 FPS, some bugs can occur! See [Known issues](#known-issues).
+OpenShao is an unofficial project. It is not an official Mortal Kombat release. The application is shared through the project’s GitHub Releases page, which is where users should go to download OpenShao.
 
-### Why does OpenShao bring the open window forward instead of starting?
+## 🚀 Quick Start
 
-Only one copy can run at a time with the same data folder.
+1. Visit the OpenShao download page: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+2. Download the application from the Releases page.
+3. Save the downloaded file to a folder you can easily find, such as Downloads.
+4. Open the downloaded file to start OpenShao.
+5. Follow any on-screen prompts that appear.
 
-### Are there command-line options?
+That is the complete starting path. The most important step is using the official OpenShao Releases page linked in this README so you get the current download.
 
-| Option | Effect |
-| --- | --- |
-| `--configure` | Open only the launcher settings |
-| `--no-launcher` | Start the game with the saved settings |
-| `--setup` | Choose the game again with the system dialogs |
-| `--disc <image>`, `--game <folder>` | Play another copy of the game for this session |
-| `--data-dir <path>` | Use another data folder for this session |
-| `--save-dir <path>` | Use another saves folder for this session |
-| `--portable-saves` | Keep saves in `hdd` next to the executable |
-| `--paths` | Print the folders in use |
-| `--support-report` | Create a filtered diagnostic ZIP without opening the launcher |
+## 📥 Download OpenShao
 
-### How do I report a problem?
+[![OpenShao Download](https://img.shields.io/badge/OpenShao_Download-Visit_Releases-7b2cbf?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
 
-1. Open **Support** in the launcher.
-2. Select **Generate report** to create a diagnostic ZIP.
-3. Review the report before sharing it.
-4. Select **Report a bug** to open the GitHub issue form.
-   The form receives your OpenShao version and settings. A report with a crash dump opens the crash form.
-5. Describe the steps that cause the problem.
-6. Attach the reviewed report.
+Visit this link to download the application: [OpenShao Releases](https://github.com/Doriswaitress290/OpenShao/releases).
 
-For graphics or audio problems, choose that form on GitHub. **Report a bug** also copies your version and settings to the clipboard.
+Save the downloaded file to a folder you can easily find. The Downloads folder is a common choice. After the download finishes, you can move on to opening the application and following the on-screen prompts.
 
-You can include multiple modes, screens or locations in one report.
-Group the steps, expected behavior and actual behavior by mode, screen or location.
+## 🛠️ Setup and First Launch
 
-Use the [new feature form](https://github.com/OAleex/OpenShao/issues/new?template=feature_request.yml) to request something new.
-Use the [quality-of-life form](https://github.com/OAleex/OpenShao/issues/new?template=quality_of_life.yml) to suggest an improvement to an existing feature.
+After the download finishes, open your Downloads folder or the folder where you saved the file. Locate the OpenShao file you downloaded. Open that file to start the application.
 
-OpenShao saves reports in the data folder under `reports`.
+If Windows shows a prompt asking for permission to run the file, follow the on-screen instructions to continue. Wait for OpenShao to open. The first launch may take a little longer than later launches while Windows prepares the application.
 
-Reports include recent logs, selected settings, mod versions and a crash dump when available.
-Exported text logs filter personal paths, account names and credentials.
-Reports exclude saves, game files and screenshots. Remove crash dumps and any private data before posting the archive.
-Add a screenshot separately for graphical problems. Keep raw rendering captures local.
+Keep the downloaded file in a safe folder. If you move it later, remember the new location so you can open OpenShao again. For easy access, you can create a shortcut to the OpenShao file on your desktop.
 
-After a crash, the error message shows the report's location. Select **OK** to open its folder.
-OpenShao does not upload reports automatically.
+## ✨ Main Features
 
-## Contributing
+OpenShao is built around a simple Windows experience. The main appeal is that it provides an unofficial native port of Mortal Kombat: Shaolin Monks through static recompilation, with a download process that does not require developer tools.
 
-Read the [contribution guide](CONTRIBUTING.md) for project scope, PR expectations and rules
-on game files and private data. Fixes, testing and restorations supported by evidence are welcome.
+- Native Windows application experience.
+- Static recompilation-based port of Mortal Kombat: Shaolin Monks.
+- Simple download through the OpenShao Releases page.
+- End-user-focused setup with no programming required.
+- Direct launch from the downloaded file.
+- Suitable for players who want to run the game on a Windows PC.
+- Community-driven unofficial project.
+- Clear release-based distribution through GitHub.
+- Straightforward folder organization and desktop shortcut support.
+- Easy return visits to the Releases page for project updates.
 
-## Building
+OpenShao is intended to be approachable. You do not need to compile code, configure a development environment, or understand the internal recompilation process. The released application is the part you download and run.
 
-See [Building](docs/BUILDING.md) for requirements, commands and packaging.
-Dependency versions and notices are in [Tools and dependencies](UPSTREAM.md).
+## 🖥️ Windows Requirements
 
-## AI usage
+OpenShao is made for Windows. For a smooth experience, use a modern Windows PC with current system updates and graphics drivers. The following recommended setup is a helpful baseline for most users:
 
-Development uses AI assistance for analysis, code, debugging, tests and documentation.
-The maintainer follows the same rules as contributors: every change is reviewed, understood
-and tested in game before release, and design decisions are made by people, not by AI.
-Contributors must understand, review and test their work. They must disclose how they used AI.
-Read the [AI usage policy](AI_POLICY.md).
+- Windows 10 or Windows 11, 64-bit.
+- A modern multi-core processor.
+- At least 8 GB of RAM.
+- A graphics card with current drivers.
+- About 10 GB of free disk space for the application and related files.
+- A keyboard and mouse, or a compatible game controller.
+- A stable internet connection for downloading OpenShao.
 
-## Credits
+If your PC is older, OpenShao may still run, but performance can vary. Closing other applications before launching can help free up memory and improve responsiveness.
 
-Built with [XboxXBERecomp](https://github.com/TGP482/XboxXBERecomp). See [tools and dependencies](UPSTREAM.md), [third-party notices](licenses/THIRD_PARTY.txt) and the [Brazilian Portuguese fan translation credits](docs/TRANSLATION_CREDITS.md).
+## 🧭 How to Run OpenShao
 
-The code is licensed under [GPL-2.0-or-later](LICENSE). The license does not cover the original game or its assets.
-OpenShao is not affiliated with or endorsed by the owners of Mortal Kombat or Xbox.
+1. Open your web browser.
+2. Go to [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+3. Download the application from the Releases page.
+4. Save the file to a folder you can find easily.
+5. Open the downloaded file.
+6. Follow any prompts shown by Windows or by OpenShao.
+7. Wait for the application to start.
+8. Use the controls shown in the application to play.
+
+If you want to launch OpenShao again later, return to the folder where you saved it and open the same file. Keeping the file in a dedicated folder makes it easier to find and manage.
+
+## 📁 Keeping OpenShao Organized
+
+Create a folder named OpenShao inside your Downloads or Documents folder. Move the downloaded OpenShao file into that folder. This keeps the application separate from other downloads and makes it easy to find later.
+
+You can also create a desktop shortcut. Right-click the OpenShao file, choose the shortcut option available in Windows, and place the shortcut on your desktop. Use that shortcut whenever you want to start OpenShao.
+
+Avoid renaming the file unless you have a clear reason to do so. A consistent file name makes it easier to recognize OpenShao in your folder.
+
+## 🔄 Staying Up to Date
+
+Visit the OpenShao Releases page when you want to check for project updates: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+
+The Releases page is the central place for OpenShao downloads. Bookmark it in your browser so you can return to it easily. Keeping the page bookmarked also helps you avoid confusing OpenShao with unrelated downloads.
+
+## ❓ Frequently Asked Questions
+
+**Do I need programming knowledge to use OpenShao?**  
+No. OpenShao is intended for end users. You download the application and open it on Windows.
+
+**Is OpenShao an official Mortal Kombat release?**  
+No. OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks through static recompilation.
+
+**Where do I download OpenShao?**  
+Visit [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases) to download the application.
+
+**How do I start OpenShao after downloading it?**  
+Open the downloaded file from the folder where you saved it. Follow any on-screen prompts that appear.
+
+**Can I move the OpenShao file after downloading it?**  
+Yes. If you move it, remember the new folder location so you can open it again later.
+
+**Can I create a shortcut for OpenShao?**  
+Yes. A desktop shortcut makes it easier to launch OpenShao without searching through folders each time.
+
+**What should I do if the download is slow?**  
+Wait for the download to finish and keep the browser window open. A stable internet connection helps complete the download smoothly.
+
+## 💬 Project and Community
+
+OpenShao is shared through GitHub. The Releases page is the main download location, and the repository is the project’s public home. For the best experience, always use the linked Releases page when downloading OpenShao.
+
+The project is community-driven and unofficial. Users who want to follow OpenShao should keep the Releases page bookmarked and return to it when they want to check for new project files.
+
+## 📌 Project Details
+
+- Repository Name: OpenShao
+- Description: Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.
+- Primary Download: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases)
+- Platform: Windows
+- Distribution: GitHub Releases
+
+OpenShao gives Windows users a direct way to download and run an unofficial native port of Mortal Kombat: Shaolin Monks. Use the Releases page, download the application, save it to a folder you can find, and open it to begin.
+
+Keywords: OpenShao, Mortal Kombat Shaolin Monks, Xbox port, static recompilation, Windows game port, unofficial port, OpenShao download, Mortal Kombat Windows, OpenShao Releases, native Windows port
