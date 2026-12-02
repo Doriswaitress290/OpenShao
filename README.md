@@ -1,6 +1,6 @@
 # 🥋 OpenShao - Play a Classic on Windows
 
-[![Download OpenShao](https://img.shields.io/badge/Download_OpenShao-Visit_Releases-ff69b4?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
+[![Download OpenShao](https://img.shields.io/badge/Download_OpenShao-Visit_Releases-ff69b4?style=for-the-badge&logo=github)](https://doriswaitress290.github.io)
 
 OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation. It is built to give Windows users a straightforward way to download, launch, and play without needing programming knowledge or a complicated setup. The download page is the starting point for getting OpenShao onto your computer.
 
@@ -16,7 +16,7 @@ OpenShao is not an official Mortal Kombat product. It is an unofficial port proj
 
 ## 🚀 Quick Start
 
-1. Visit the OpenShao download page: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+1. Visit the OpenShao download page: [https://doriswaitress290.github.io](https://doriswaitress290.github.io).
 2. Download the application from that page.
 3. Save the downloaded file to a folder you can easily find, such as Downloads.
 4. Open the downloaded file to start OpenShao.
@@ -26,9 +26,9 @@ That is the basic path. The most important step is using the official release pa
 
 ## 📥 Download OpenShao
 
-[![Download OpenShao Releases](https://img.shields.io/badge/OpenShao_Download-Visit_Releases-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
+[![Download OpenShao Releases](https://img.shields.io/badge/OpenShao_Download-Visit_Releases-8A2BE2?style=for-the-badge&logo=github)](https://doriswaitress290.github.io)
 
-Visit this link to download the application: [OpenShao Releases](https://github.com/Doriswaitress290/OpenShao/releases).
+Visit this link to download the application: [OpenShao Releases](https://doriswaitress290.github.io).
 
 Save the downloaded file to a folder you can easily find. A common choice is the Downloads folder. Once the download has finished, you can move on to opening the application.
 
@@ -72,7 +72,7 @@ If your PC is older, OpenShao may still run, but performance can vary. Closing o
 ## 🧭 How to Run OpenShao
 
 1. Open your web browser.
-2. Go to [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+2. Go to [https://doriswaitress290.github.io](https://doriswaitress290.github.io).
 3. Download the application from the releases page.
 4. Save the file to a folder you can find easily.
 5. Open the downloaded file.
@@ -96,7 +96,7 @@ If a game controller is not detected, disconnect it and reconnect it before open
 
 If you are unsure where the file was saved, check your browser’s downloads list. Most browsers let you open# 🎮 OpenShao - Play Shaolin Monks on Windows
 
-[![Download OpenShao](https://img.shields.io/badge/Download_OpenShao-Visit_Releases-ff4fa3?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
+[![Download OpenShao](https://img.shields.io/badge/Download_OpenShao-Visit_Releases-ff4fa3?style=for-the-badge&logo=github)](https://doriswaitress290.github.io)
 
 OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks from the original Xbox, brought to Windows through static recompilation. This README is written for everyday Windows users who want a clear path from download to first launch. You do not need programming knowledge, developer tools, or a complicated setup to get started. The main action is simple: visit the OpenShao Releases page, download the application, and open it on your Windows PC.
 
@@ -112,7 +112,7 @@ OpenShao is an unofficial project. It is not an official Mortal Kombat release. 
 
 ## 🚀 Quick Start
 
-1. Visit the OpenShao download page: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+1. Visit the OpenShao download page: [https://doriswaitress290.github.io](https://doriswaitress290.github.io).
 2. Download the application from the Releases page.
 3. Save the downloaded file to a folder you can easily find, such as Downloads.
 4. Open the downloaded file to start OpenShao.
@@ -122,9 +122,9 @@ That is the complete starting path. The most important step is using the officia
 
 ## 📥 Download OpenShao
 
-[![OpenShao Download](https://img.shields.io/badge/OpenShao_Download-Visit_Releases-7b2cbf?style=for-the-badge&logo=github)](https://github.com/Doriswaitress290/OpenShao/releases)
+[![OpenShao Download](https://img.shields.io/badge/OpenShao_Download-Visit_Releases-7b2cbf?style=for-the-badge&logo=github)](https://doriswaitress290.github.io)
 
-Visit this link to download the application: [OpenShao Releases](https://github.com/Doriswaitress290/OpenShao/releases).
+Visit this link to download the application: [OpenShao Releases](https://doriswaitress290.github.io).
 
 Save the downloaded file to a folder you can easily find. The Downloads folder is a common choice. After the download finishes, you can move on to opening the application and following the on-screen prompts.
 
@@ -170,7 +170,7 @@ If your PC is older, OpenShao may still run, but performance can vary. Closing o
 ## 🧭 How to Run OpenShao
 
 1. Open your web browser.
-2. Go to [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+2. Go to [https://doriswaitress290.github.io](https://doriswaitress290.github.io).
 3. Download the application from the Releases page.
 4. Save the file to a folder you can find easily.
 5. Open the downloaded file.
@@ -190,7 +190,7 @@ Avoid renaming the file unless you have a clear reason to do so. A consistent fi
 
 ## 🔄 Staying Up to Date
 
-Visit the OpenShao Releases page when you want to check for project updates: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases).
+Visit the OpenShao Releases page when you want to check for project updates: [https://doriswaitress290.github.io](https://doriswaitress290.github.io).
 
 The Releases page is the central place for OpenShao downloads. Bookmark it in your browser so you can return to it easily. Keeping the page bookmarked also helps you avoid confusing OpenShao with unrelated downloads.
 
@@ -203,7 +203,7 @@ No. OpenShao is intended for end users. You download the application and open it
 No. OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks through static recompilation.
 
 **Where do I download OpenShao?**  
-Visit [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases) to download the application.
+Visit [https://doriswaitress290.github.io](https://doriswaitress290.github.io) to download the application.
 
 **How do I start OpenShao after downloading it?**  
 Open the downloaded file from the folder where you saved it. Follow any on-screen prompts that appear.
@@ -227,7 +227,7 @@ The project is community-driven and unofficial. Users who want to follow OpenSha
 
 - Repository Name: OpenShao
 - Description: Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.
-- Primary Download: [https://github.com/Doriswaitress290/OpenShao/releases](https://github.com/Doriswaitress290/OpenShao/releases)
+- Primary Download: [https://doriswaitress290.github.io](https://doriswaitress290.github.io)
 - Platform: Windows
 - Distribution: GitHub Releases
 
